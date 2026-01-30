@@ -1,0 +1,24 @@
+POST http://localhost:3333/subscriptions
+Content-Type: application/json
+
+{
+  "name": "Rafael Thober",
+  "email": "rafaelthober01@gmail.com",
+  "referrer": "9ccb4852-3c18-4254-baf9-57fd9839c67d"
+}
+
+####
+
+GET http://localhost:3333/invites/9ccb4852-3c18-4254-baf9-57fd9839c67d
+####
+
+GET http://localhost:3333/subscribers/9ccb4852-3c18-4254-baf9-57fd9839c67d/ranking/clicks
+
+####
+GET http://localhost:3333/subscribers/9ccb4852-3c18-4254-baf9-57fd9839c67d/ranking/count
+
+####
+GET http://localhost:3333/subscribers/9ccb4852-3c18-4254-baf9-57fd9839c67d/ranking/position
+
+####
+GET http://localhost:3333/ranking
